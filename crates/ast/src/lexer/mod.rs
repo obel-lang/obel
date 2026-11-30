@@ -1,5 +1,5 @@
-mod lexer;
+mod internal;
 mod tokens;
 
-pub use lexer::*;
+pub use internal::*;
 pub use tokens::*;
