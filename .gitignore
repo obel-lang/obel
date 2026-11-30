@@ -1,0 +1,7 @@
+/target/
+
+crates/*/target/
+
+crates/*/src/main.rs
+
+hidden/
