@@ -1,9 +1,0 @@
-[package]
-name = "tools"
-version.workspace = true
-edition.workspace = true
-license.workspace = true
-
-[dependencies]
-lexer = { path = "../lexer" }
-bumpalo = {version = "3.20.4", features = ["collections", "allocator-api2"] }
