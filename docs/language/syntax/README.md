@@ -5,8 +5,8 @@ This section describes the syntactic structure of Obel.
 It covers the rules for writing valid Obel programs, including lexical elements, expressions, statements, and declarations.
 
 ## Contents
-- Documented:
-  - [Declarations](declarations/README.md) — Functions, types, variables, and other declarations. (Documented)
+- Documented
+  - [Declarations](declarations/README.md) — Functions, types, variables, and other declarations.
 
 - Not documented yet
   - [Lexical Structure](lexical-structure.md) — Source text, tokens, whitespace, and comments.
