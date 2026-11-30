@@ -5,14 +5,16 @@ This section describes the syntactic structure of Obel.
 It covers the rules for writing valid Obel programs, including lexical elements, expressions, statements, and declarations.
 
 ## Contents
+- Documented:
+  - [Declarations](declarations/README.md) — Functions, types, variables, and other declarations. (Documented)
 
-- [Lexical Structure](lexical-structure.md) — Source text, tokens, whitespace, and comments. (Not documented)
-- [Identifiers](identifiers.md) — Naming rules and identifier restrictions. (Not documented)
-- [Literals](literals.md) — Literal values and their syntax. (Not documented)
-- [Operators](operators.md) — Operators, precedence, and associativity. (Not documented)
-- [Expressions](expressions.md) — Expression forms and composition rules. (Not documented)
-- [Statements](statements.md) — Executable statements and control structures. (Not documented)
-- [Declarations](declarations/README.md) — Functions, types, variables, and other declarations. (Documented)
+- Not documented yet
+  - [Lexical Structure](lexical-structure.md) — Source text, tokens, whitespace, and comments.
+  - [Identifiers](identifiers.md) — Naming rules and identifier restrictions.
+  - [Literals](literals.md) — Literal values and their syntax. 
+  - [Operators](operators.md) — Operators, precedence, and associativity.  
+  - [Expressions](expressions.md) — Expression forms and composition rules.  
+  - [Statements](statements.md) — Executable statements and control structures. 
 
 ## Conventions
 

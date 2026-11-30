@@ -10,13 +10,16 @@ It serves as the primary reference for understanding Obel's syntax, semantics, a
 
 Documents the grammatical structure and syntax rules of the language.
 
-- [Syntax Overview](syntax/README.md) (Documented)
-- [Lexical Structure](syntax/lexical-structure.md) (Not documented)
-- [Identifiers](syntax/identifiers.md) (Not documented)
-- [Literals](syntax/literals.md) (Not documented)
-- [Operators](syntax/operators.md) (Not documented)
-- [Expressions](syntax/expressions.md) (Not documented)
-- [Statements](syntax/statements.md) (Not documented)
+- Documented
+    - [Syntax Overview](syntax/README.md)
+
+- Not documented yet
+  - [Lexical Structure](syntax/lexical-structure.md)
+  - [Identifiers](syntax/identifiers.md) 
+  - [Literals](syntax/literals.md)
+  - [Operators](syntax/operators.md) 
+  - [Expressions](syntax/expressions.md)
+  - [Statements](syntax/statements.md) 
 
 ### Semantics
 
